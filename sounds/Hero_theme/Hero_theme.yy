@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"BeepBox_Song_115",
+  "%Name":"Hero_theme",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -12,7 +12,7 @@
   "conversionMode":0,
   "duration":51.2,
   "exportDir":"",
-  "name":"BeepBox_Song_115",
+  "name":"Hero_theme",
   "parent":{
     "name":"VisualNovel",
     "path":"VisualNovel.yyp",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"BeepBox_Song_115.wav",
+  "soundFile":"Hero_theme.wav",
   "volume":1.0,
 }

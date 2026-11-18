@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"BeepBox_Song__1_",
+  "%Name":"Enemy",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -12,7 +12,7 @@
   "conversionMode":0,
   "duration":51.2,
   "exportDir":"",
-  "name":"BeepBox_Song__1_",
+  "name":"Enemy",
   "parent":{
     "name":"VisualNovel",
     "path":"VisualNovel.yyp",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"BeepBox_Song__1_.wav",
+  "soundFile":"Enemy.wav",
   "volume":1.0,
 }

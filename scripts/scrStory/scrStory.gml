@@ -141,7 +141,12 @@ function story_script() {
 		enter("Christian"),
 		say("Christian", "No, I unfortunately don't know where caius is, the main part is getting home. Though, I can't believe the people we encountered today."),
 		say("Christian", "Well, last stop, home I guess."),
-		// insert road above this line
+		leave("kwebbelslop"),
+		leave("Christian"),
+		leave("TJ"),
+		leave("Emerson"),
+		goto_room(rmFM1387),
+		enter("Christian"),
 		say("Christian", "Gosh, what a journey, let me make a call to somebody."),
 		leave("Christian"),
 		enter("TJ"),

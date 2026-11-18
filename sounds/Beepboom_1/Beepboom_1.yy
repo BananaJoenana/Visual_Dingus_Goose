@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"BeepBox_Song",
+  "%Name":"Beepboom_1",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -12,7 +12,7 @@
   "conversionMode":0,
   "duration":51.2,
   "exportDir":"",
-  "name":"BeepBox_Song",
+  "name":"Beepboom_1",
   "parent":{
     "name":"VisualNovel",
     "path":"VisualNovel.yyp",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"BeepBox_Song.wav",
+  "soundFile":"Beepboom_1.wav",
   "volume":1.0,
 }
